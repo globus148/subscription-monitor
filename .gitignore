@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+venv/
+.venv/
+
+# База данных
+*.db
+*.db-journal
+*.db-wal
+
+# Переменные окружения
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Alembic
+alembic/versions/*.pyc
+
+# Тесты
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Временные файлы
+texnostrelka2026_temp/
