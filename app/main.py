@@ -17,8 +17,11 @@ from fastapi.responses import HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
+from app import crud
 from app.config import BASE_DIR, settings
-from app.database import Base, engine
+from app.database import Base, SessionLocal, engine
+from app import models  # noqa: F401
+from app.routers import categories, subscriptions
 
 
 @asynccontextmanager
@@ -31,6 +34,8 @@ async def lifespan(app: FastAPI):
     В продакшене рекомендуется использовать Alembic (см. Стоун 3).
     """
     Base.metadata.create_all(bind=engine)
+    with SessionLocal() as db:
+        crud.seed_default_categories(db)
     yield
 
 
@@ -43,6 +48,9 @@ app = FastAPI(
     redoc_url="/redoc",
     lifespan=lifespan,
 )
+
+app.include_router(categories.router)
+app.include_router(subscriptions.router)
 
 # Подключение статики (CSS, JS, изображения)
 app.mount(

@@ -286,9 +286,9 @@ docs: update README with final instructions
 | Дата | Стоун | Статус | Комментарий |
 |------|-------|--------|-------------|
 | 2026-06-29 | 1. Документация | ✅ Завершён | AGENT.md, TODO.md, README.md |
-| | 2. Скелет проекта | ⏳ Ожидает | |
-| | 3. Модели БД | ⏳ Ожидает | |
-| | 4. CRUD API | ⏳ Ожидает | |
+| 2026-06-29 | 2. Скелет проекта | ✅ Завершён | FastAPI app, config, database, .env.example, requirements.txt |
+| 2026-06-29 | 3. Модели БД | ✅ Завершён | Category/Subscription models, Pydantic schemas, initial Alembic migration |
+| 2026-06-29 | 4. CRUD API | ✅ Завершён | CRUD layer, category/subscription routers, default category seeding |
 | | 5. Фронтенд (база) | ⏳ Ожидает | |
 | | 6. Аналитика | ⏳ Ожидает | |
 | | 7. Прогноз | ⏳ Ожидает | |

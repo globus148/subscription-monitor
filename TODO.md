@@ -14,42 +14,42 @@ _Commit: `docs: initialize project documentation`_
 
 ---
 
-## ⏳ Стоун 2: Скелет проекта
+## ✅ Стоун 2: Скелет проекта
 _Commit: `chore: setup project skeleton and dependencies`_
 
-- [ ] Создать `.gitignore` (Python, SQLite, .env, __pycache__, IDE)
-- [ ] Создать `.env.example` с шаблоном переменных окружения
-- [ ] Создать `requirements.txt` со всеми зависимостями
-- [ ] Создать `app/__init__.py`
-- [ ] Создать `app/config.py` — настройки через pydantic-settings
-- [ ] Создать `app/database.py` — SQLAlchemy engine + session
-- [ ] Создать `app/main.py` — FastAPI приложение + запуск uvicorn
-- [ ] Проверить: `python -m app.main` запускается, открывается Swagger UI
+- [x] Создать `.gitignore` (Python, SQLite, .env, __pycache__, IDE)
+- [x] Создать `.env.example` с шаблоном переменных окружения
+- [x] Создать `requirements.txt` со всеми зависимостями
+- [x] Создать `app/__init__.py`
+- [x] Создать `app/config.py` — настройки через pydantic-settings
+- [x] Создать `app/database.py` — SQLAlchemy engine + session
+- [x] Создать `app/main.py` — FastAPI приложение + запуск uvicorn
+- [x] Проверить: `python -m app.main` запускается, открывается Swagger UI
 
 ---
 
-## ⏳ Стоун 3: Модели БД + Миграции
+## ✅ Стоун 3: Модели БД + Миграции
 _Commit: `feat: add database models and migrations`_
 
-- [ ] Создать `app/models.py` — модели Category и Subscription
-- [ ] Создать `app/schemas.py` — Pydantic-схемы для Category и Subscription
-- [ ] Инициализировать Alembic: `alembic init alembic`
-- [ ] Настроить Alembic на использование моделей из `app.models`
-- [ ] Создать первую миграцию: `alembic revision --autogenerate -m "initial"`
-- [ ] Проверить: миграция применяется, таблицы создаются в SQLite
+- [x] Создать `app/models.py` — модели Category и Subscription
+- [x] Создать `app/schemas.py` — Pydantic-схемы для Category и Subscription
+- [x] Инициализировать Alembic: `alembic init alembic`
+- [x] Настроить Alembic на использование моделей из `app.models`
+- [x] Создать первую миграцию: `alembic revision --autogenerate -m "initial"`
+- [x] Проверить: миграция применяется, таблицы создаются в SQLite
 
 ---
 
-## ⏳ Стоун 4: REST API — CRUD подписок и категорий
+## ✅ Стоун 4: REST API — CRUD подписок и категорий
 _Commit: `feat: implement subscriptions CRUD API`_
 
-- [ ] Создать `app/crud.py` — CRUD-операции для Category и Subscription
-- [ ] Создать `app/routers/__init__.py`
-- [ ] Создать `app/routers/categories.py` — эндпоинты GET (список), POST, PUT, DELETE
-- [ ] Создать `app/routers/subscriptions.py` — эндпоинты GET, POST, PUT, DELETE + поиск и фильтрация
-- [ ] Подключить роутеры в `app/main.py`
-- [ ] Добавить сидирование предустановленных категорий при запуске
-- [ ] Проверить через Swagger UI: все CRUD-операции работают
+- [x] Создать `app/crud.py` — CRUD-операции для Category и Subscription
+- [x] Создать `app/routers/__init__.py`
+- [x] Создать `app/routers/categories.py` — эндпоинты GET (список), POST, PUT, DELETE
+- [x] Создать `app/routers/subscriptions.py` — эндпоинты GET, POST, PUT, DELETE + поиск и фильтрация
+- [x] Подключить роутеры в `app/main.py`
+- [x] Добавить сидирование предустановленных категорий при запуске
+- [x] Проверить через Swagger UI: все CRUD-операции работают
 
 ---
 
